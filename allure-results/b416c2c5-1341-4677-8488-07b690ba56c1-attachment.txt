@@ -1,0 +1,22 @@
+=== Test Data Generated ===
+Company Name: Langworth and Sons
+First Name: Destiney
+Last Name: Anderson
+Title: Principal Web Officer
+Phone: +1-616-541-1090
+Email: Ervin.Hagenes@gmail.com
+============================
+
+Navigated to Leaftaps login page
+✓ Successfully navigated to login page
+Entered username: demosalesmanager
+Entered password: crmsfa
+Clicked login button
+Login successful - page loaded
+✓ Successfully logged in
+Navigated to CRM/SFA module
+Navigated to Leads section
+Clicked Create Lead button
+Entered company name: Langworth and Sons
+Entered first name: Destiney
+Entered last name: Anderson

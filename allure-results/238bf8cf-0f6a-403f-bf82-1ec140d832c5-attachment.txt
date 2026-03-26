@@ -1,0 +1,11 @@
+Navigated to Leaftaps login page
+Entered username: demosalesmanager
+Entered password: crmsfa
+Clicked login button
+Login successful - page loaded
+Navigated to CRM/SFA module
+Navigated to Leads section
+Clicked Create Lead button
+Entered company name: Kirlin, Rodriguez and Rohan
+Entered first name: Susie
+Entered last name: Tremblay-Reichert

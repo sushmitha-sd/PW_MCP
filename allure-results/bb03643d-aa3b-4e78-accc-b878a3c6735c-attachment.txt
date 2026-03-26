@@ -1,0 +1,22 @@
+=== Test Data Generated ===
+Company Name: Becker - Kozey
+First Name: Hershel
+Last Name: Erdman
+Title: Human Mobility Orchestrator
+Phone: +1-174-495-5837
+Email: Dimitri.Veum@hotmail.com
+============================
+
+Navigated to Leaftaps login page
+✓ Successfully navigated to login page
+Entered username: demosalesmanager
+Entered password: crmsfa
+Clicked login button
+Login successful - page loaded
+✓ Successfully logged in
+Navigated to CRM/SFA module
+Navigated to Leads section
+Clicked Create Lead button
+Entered company name: Becker - Kozey
+Entered first name: Hershel
+Entered last name: Erdman

@@ -1,0 +1,1002 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - menubar [ref=e9]:
+      - textbox [ref=e10]
+      - table [ref=e11]:
+        - rowgroup [ref=e12]:
+          - row "CRM/SFA Docs Wiki eCommerce" [ref=e13]:
+            - menuitem "CRM/SFA" [ref=e14]
+            - menuitem "Docs Wiki" [ref=e15]:
+              - link "Docs Wiki" [ref=e16] [cursor=pointer]:
+                - /url: http://www.opentaps.org/docs/?externalLoginKey=EL950352820575
+            - menuitem "eCommerce" [ref=e17]:
+              - link "eCommerce" [ref=e18] [cursor=pointer]:
+                - /url: /ecommerce/control/main?externalLoginKey=EL950352820575
+    - link "opentaps CRM" [ref=e20] [cursor=pointer]:
+      - /url: /opentaps/
+      - img "opentaps CRM" [ref=e21]
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - text: demosalesmanager |
+      - link "Profile" [ref=e24] [cursor=pointer]:
+        - /url: /crmsfa/control/myProfile
+      - text: "|"
+      - link "Shortcuts" [ref=e25] [cursor=pointer]:
+        - /url: javascript:showKeyboardShortcutsHelp();
+      - text: "|"
+      - link "Logout" [ref=e26] [cursor=pointer]:
+        - /url: /crmsfa/control/logout
+    - generic [ref=e27]:
+      - table [ref=e36]:
+        - rowgroup [ref=e37]:
+          - row "Search" [ref=e38]:
+            - cell [ref=e39]:
+              - textbox [ref=e43]
+            - cell "Search" [ref=e44]:
+              - table [ref=e48] [cursor=pointer]:
+                - rowgroup [ref=e49]:
+                  - row "Search" [ref=e50]:
+                    - cell [ref=e51]
+                    - cell "Search" [ref=e53]:
+                      - emphasis [ref=e54]:
+                        - button "Search" [ref=e55]
+                    - cell [ref=e56]
+      - link "Live help for this page on opentaps Wiki" [ref=e58] [cursor=pointer]:
+        - /url: http://www.opentaps.org/docs/index.php?title=Create_Lead_Screen&oldid=0
+        - img "Live help for this page on opentaps Wiki" [ref=e59]
+      - link "Get help from an opentaps Partner" [ref=e60] [cursor=pointer]:
+        - /url: http://www.opentaps.org/contact
+        - img "Get help from an opentaps Partner" [ref=e61]
+  - list:
+    - listitem [ref=e63]:
+      - link "My Home" [ref=e69] [cursor=pointer]:
+        - /url: /crmsfa/control/myHomeMain
+    - listitem [ref=e70]:
+      - link "Leads" [ref=e76] [cursor=pointer]:
+        - /url: /crmsfa/control/leadsMain
+    - listitem [ref=e77]:
+      - link "Contacts" [ref=e83] [cursor=pointer]:
+        - /url: /crmsfa/control/contactsMain
+    - listitem [ref=e84]:
+      - link "Accounts" [ref=e90] [cursor=pointer]:
+        - /url: /crmsfa/control/accountsMain
+    - listitem [ref=e91]:
+      - link "Cases" [ref=e97] [cursor=pointer]:
+        - /url: /crmsfa/control/casesMain
+    - listitem [ref=e98]:
+      - link "Activities" [ref=e104] [cursor=pointer]:
+        - /url: /crmsfa/control/activitiesMain
+    - listitem [ref=e105]:
+      - link "Opportunities" [ref=e111] [cursor=pointer]:
+        - /url: /crmsfa/control/opportunitiesMain
+    - listitem [ref=e112]:
+      - link "Quotes" [ref=e118] [cursor=pointer]:
+        - /url: /crmsfa/control/quotesMain
+    - listitem [ref=e119]:
+      - link "Orders" [ref=e125] [cursor=pointer]:
+        - /url: /crmsfa/control/ordersMain
+    - listitem [ref=e126]:
+      - link "Forecasts" [ref=e132] [cursor=pointer]:
+        - /url: /crmsfa/control/forecastsMain
+    - listitem [ref=e133]:
+      - link "Marketing" [ref=e139] [cursor=pointer]:
+        - /url: /crmsfa/control/marketingMain
+    - listitem [ref=e140]:
+      - link "Partners" [ref=e146] [cursor=pointer]:
+        - /url: /crmsfa/control/partnersMain
+    - listitem [ref=e147]:
+      - link "Teams" [ref=e153] [cursor=pointer]:
+        - /url: /crmsfa/control/teamsMain
+    - listitem [ref=e154]:
+      - link "Reports" [ref=e160] [cursor=pointer]:
+        - /url: /crmsfa/control/viewDashboard
+    - listitem [ref=e161]:
+      - link "opentaps" [ref=e167] [cursor=pointer]:
+        - /url: /opentaps?externalLoginKey=EL587477629327
+  - table [ref=e170]:
+    - rowgroup [ref=e171]:
+      - 'row "Last Viewed: Kiarra Schuppe (Schroeder… Halie Feest (Bahringer - … Kyle Davis (Botsford - Sc… Mary Labadie (Keebler - Y… Avery Collier (Johns, Ber… Vinoth S (TestLeaf) Vinoth S (Qeagle)" [ref=e172]':
+        - 'cell "Last Viewed: Kiarra Schuppe (Schroeder… Halie Feest (Bahringer - … Kyle Davis (Botsford - Sc… Mary Labadie (Keebler - Y… Avery Collier (Johns, Ber… Vinoth S (TestLeaf) Vinoth S (Qeagle)" [ref=e173]':
+          - list [ref=e174]:
+            - listitem [ref=e175]:
+              - generic [ref=e176]: "Last Viewed:"
+            - listitem [ref=e177]:
+              - link "Kiarra Schuppe (Schroeder…" [ref=e178] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11752
+            - listitem [ref=e179]:
+              - link "Halie Feest (Bahringer - …" [ref=e180] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11750
+            - listitem [ref=e181]:
+              - link "Kyle Davis (Botsford - Sc…" [ref=e182] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11751
+            - listitem [ref=e183]:
+              - link "Mary Labadie (Keebler - Y…" [ref=e184] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11749
+            - listitem [ref=e185]:
+              - link "Avery Collier (Johns, Ber…" [ref=e186] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=11748
+            - listitem [ref=e187]:
+              - link "Vinoth S (TestLeaf)" [ref=e188] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=10226
+            - listitem [ref=e189]:
+              - link "Vinoth S (Qeagle)" [ref=e190] [cursor=pointer]:
+                - /url: /crmsfa/control/viewLead?partyId=10226
+  - generic [ref=e192]:
+    - generic [ref=e193]:
+      - generic [ref=e194]:
+        - generic [ref=e199]: Shortcuts
+        - list [ref=e201]:
+          - listitem [ref=e202]:
+            - link "My Leads" [ref=e203] [cursor=pointer]:
+              - /url: /crmsfa/control/myLeads
+          - listitem [ref=e204]:
+            - link "Create Lead" [ref=e205] [cursor=pointer]:
+              - /url: /crmsfa/control/createLeadForm
+          - listitem [ref=e206]:
+            - link "Find Leads" [ref=e207] [cursor=pointer]:
+              - /url: /crmsfa/control/findLeads
+          - listitem [ref=e208]:
+            - link "Merge Leads" [ref=e209] [cursor=pointer]:
+              - /url: /crmsfa/control/mergeLeadsForm
+          - listitem [ref=e210]:
+            - link "Upload Leads" [ref=e211] [cursor=pointer]:
+              - /url: /crmsfa/control/uploadLeadsForm
+          - listitem [ref=e212]:
+            - link "Request Catalog" [ref=e213] [cursor=pointer]:
+              - /url: /crmsfa/control/createCatalogRequestForm
+      - generic [ref=e216]:
+        - generic [ref=e220] [cursor=pointer]: Create Account
+        - generic [ref=e222]:
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - text: "Account Name:"
+              - textbox "Account Name:" [ref=e230]
+            - generic [ref=e233]:
+              - text: "Phone Number:"
+              - table [ref=e237]:
+                - rowgroup [ref=e238]:
+                  - row "1" [ref=e239]:
+                    - cell "1" [ref=e240]:
+                      - textbox [ref=e244]: "1"
+                    - cell [ref=e245]:
+                      - textbox [ref=e249]
+                    - cell [ref=e250]:
+                      - textbox [ref=e254]
+            - generic [ref=e255]:
+              - text: "E-Mail Address:"
+              - textbox "E-Mail Address:" [ref=e257]
+          - table [ref=e264]:
+            - rowgroup [ref=e265]:
+              - row "Create Account" [ref=e266]:
+                - cell "Create Account" [ref=e267]:
+                  - table [ref=e268] [cursor=pointer]:
+                    - rowgroup [ref=e269]:
+                      - row "Create Account" [ref=e270]:
+                        - cell [ref=e271]
+                        - cell "Create Account" [ref=e273]:
+                          - emphasis [ref=e274]:
+                            - button "Create Account" [ref=e275]
+                        - cell [ref=e276]
+      - generic [ref=e280]:
+        - generic [ref=e284] [cursor=pointer]: Create Contact
+        - generic [ref=e286]:
+          - generic [ref=e291]:
+            - generic [ref=e292]:
+              - text: "First name:"
+              - textbox "First name:" [ref=e294]
+            - generic [ref=e295]:
+              - text: "Last name:"
+              - textbox "Last name:" [ref=e297]
+            - generic [ref=e298]:
+              - text: "Account:"
+              - generic [ref=e299]:
+                - generic:
+                  - textbox "Account:" [ref=e300]: Type text
+                  - img [ref=e301] [cursor=pointer]
+            - generic [ref=e304]:
+              - text: "Phone Number:"
+              - table [ref=e308]:
+                - rowgroup [ref=e309]:
+                  - row "1" [ref=e310]:
+                    - cell "1" [ref=e311]:
+                      - textbox [ref=e315]: "1"
+                    - cell [ref=e316]:
+                      - textbox [ref=e320]
+                    - cell [ref=e321]:
+                      - textbox [ref=e325]
+            - generic [ref=e326]:
+              - text: "E-Mail Address:"
+              - textbox "E-Mail Address:" [ref=e328]
+          - table [ref=e335]:
+            - rowgroup [ref=e336]:
+              - row "Create Contact" [ref=e337]:
+                - cell "Create Contact" [ref=e338]:
+                  - table [ref=e339] [cursor=pointer]:
+                    - rowgroup [ref=e340]:
+                      - row "Create Contact" [ref=e341]:
+                        - cell [ref=e342]
+                        - cell "Create Contact" [ref=e344]:
+                          - emphasis [ref=e345]:
+                            - button "Create Contact" [ref=e346]
+                        - cell [ref=e347]
+      - generic [ref=e351]:
+        - generic [ref=e355] [cursor=pointer]: Create Case
+        - generic [ref=e357]:
+          - generic [ref=e362]:
+            - generic [ref=e363]:
+              - text: "Subject:"
+              - textbox "Subject:" [ref=e365]
+            - generic [ref=e366]:
+              - text: "Account:"
+              - generic [ref=e367]:
+                - generic:
+                  - textbox "Account:" [ref=e368]: Type text
+                  - img [ref=e369] [cursor=pointer]
+          - table [ref=e376]:
+            - rowgroup [ref=e377]:
+              - row "Create Case" [ref=e378]:
+                - cell "Create Case" [ref=e379]:
+                  - table [ref=e380] [cursor=pointer]:
+                    - rowgroup [ref=e381]:
+                      - row "Create Case" [ref=e382]:
+                        - cell [ref=e383]
+                        - cell "Create Case" [ref=e385]:
+                          - emphasis [ref=e386]:
+                            - button "Create Case" [ref=e387]
+                        - cell [ref=e388]
+      - generic [ref=e396] [cursor=pointer]: Create Lead
+      - generic [ref=e400]:
+        - generic [ref=e404] [cursor=pointer]: Create Opportunity
+        - generic [ref=e406]:
+          - generic [ref=e411]:
+            - generic [ref=e412]:
+              - text: "Account Or Lead:"
+              - generic [ref=e413]:
+                - generic:
+                  - textbox "Account Or Lead:" [ref=e414]: Type text
+                  - img [ref=e415] [cursor=pointer]
+            - generic [ref=e416]:
+              - text: "Opportunity Name:"
+              - textbox "Opportunity Name:" [ref=e418]
+            - generic [ref=e419]:
+              - text: "Initial Stage:"
+              - generic [ref=e420]:
+                - generic:
+                  - textbox "Initial Stage:" [ref=e421]: Prospect
+                  - img [ref=e422] [cursor=pointer]
+            - generic [ref=e423]:
+              - text: "Opportunity Amount:"
+              - textbox "Opportunity Amount:" [ref=e425]
+            - generic [ref=e426]:
+              - text: "Estimated Close Date:"
+              - generic [ref=e427]:
+                - generic:
+                  - textbox "Estimated Close Date:" [ref=e428]
+                  - img [ref=e429] [cursor=pointer]
+          - table [ref=e436]:
+            - rowgroup [ref=e437]:
+              - row "Create Opportunity" [ref=e438]:
+                - cell "Create Opportunity" [ref=e439]:
+                  - table [ref=e440] [cursor=pointer]:
+                    - rowgroup [ref=e441]:
+                      - row "Create Opportunity" [ref=e442]:
+                        - cell [ref=e443]
+                        - cell "Create Opportunity" [ref=e445]:
+                          - emphasis [ref=e446]:
+                            - button "Create Opportunity" [ref=e447]
+                        - cell [ref=e448]
+    - generic [ref=e450]:
+      - generic [ref=e456]: Create Lead
+      - generic [ref=e464]:
+        - table [ref=e466]:
+          - rowgroup [ref=e467]:
+            - row [ref=e468]:
+              - cell [ref=e469]
+              - cell [ref=e470]
+        - table [ref=e472]:
+          - rowgroup [ref=e473]:
+            - row "Company Name Deckow, Kessler and Rice Parent Account Lookup" [ref=e474]:
+              - cell "Company Name" [ref=e475]
+              - cell "Deckow, Kessler and Rice" [ref=e476]:
+                - textbox [ref=e477]: Deckow, Kessler and Rice
+              - cell "Parent Account" [ref=e478]
+              - cell "Lookup" [ref=e479]:
+                - textbox [ref=e480]
+                - link "Lookup" [ref=e481] [cursor=pointer]:
+                  - /url: javascript:call_fieldlookup2(document.createLeadForm.parentPartyId,'LookupAccounts;jsessionid=C6174E27FA913FB382C81B77B5DC3439.jvm1');
+                  - img "Lookup" [ref=e482]
+            - row "First name Pamela Last name Little" [ref=e483]:
+              - cell "First name" [ref=e484]
+              - cell "Pamela" [ref=e485]:
+                - textbox [ref=e486]: Pamela
+              - cell "Last name" [ref=e487]
+              - cell "Little" [ref=e488]:
+                - textbox [active] [ref=e489]: Little
+            - row "Source Marketing Campaign" [ref=e490]:
+              - cell "Source" [ref=e491]
+              - cell [ref=e492]:
+                - combobox [ref=e493]:
+                  - option [selected]
+                  - option "Cold Call"
+                  - option "Conference"
+                  - option "Direct Mail"
+                  - option "Employee"
+                  - option "Existing Customer"
+                  - option "Other"
+                  - option "Partner"
+                  - option "Public Relations"
+                  - option "Self Generated"
+                  - option "Tradeshow"
+                  - option "Website"
+                  - option "Word of Mouth"
+              - cell "Marketing Campaign" [ref=e494]
+              - cell [ref=e495]:
+                - combobox [ref=e496]:
+                  - option [selected]
+                  - option "Affiliate Sites"
+                  - option "Automobile"
+                  - option "Car and Driver"
+                  - option "Catalog Generating Marketing Campaigns"
+                  - option "Demo Marketing Campaign"
+                  - option "eCommerce Site Internal Campaign"
+                  - option "Pay Per Click Advertising"
+                  - option "Road and Track"
+            - row "First Name (Local) Last Name (Local)" [ref=e497]:
+              - cell "First Name (Local)" [ref=e498]
+              - cell [ref=e499]:
+                - textbox [ref=e500]
+              - cell "Last Name (Local)" [ref=e501]
+              - cell [ref=e502]:
+                - textbox [ref=e503]
+            - row "Salutation Birth Date View Calendar" [ref=e504]:
+              - cell "Salutation" [ref=e505]
+              - cell [ref=e506]:
+                - textbox [ref=e507]
+              - cell "Birth Date" [ref=e508]
+              - cell "View Calendar" [ref=e509]:
+                - 'textbox "Format: M/d/yy" [ref=e510]'
+                - link "View Calendar" [ref=e511] [cursor=pointer]:
+                  - /url: javascript:opentaps.toggleClass(document.getElementById('createLeadForm_birthDate-calendar-placeholder'), 'hidden');
+                  - img "View Calendar" [ref=e512]
+            - row "Title Department" [ref=e513]:
+              - cell "Title" [ref=e514]
+              - cell [ref=e515]:
+                - textbox [ref=e516]
+              - cell "Department" [ref=e517]
+              - cell [ref=e518]:
+                - textbox [ref=e519]
+            - row "Annual Revenue Preferred Currency USD - American Dollar" [ref=e520]:
+              - cell "Annual Revenue" [ref=e521]
+              - cell [ref=e522]:
+                - textbox [ref=e523]
+              - cell "Preferred Currency" [ref=e524]
+              - cell "USD - American Dollar" [ref=e525]:
+                - combobox [ref=e526]:
+                  - option
+                  - option "AFA - Afghani"
+                  - option "ALL - Albanian Lek"
+                  - option "DZD - Algerian Dinar"
+                  - option "ADP - Andoran peseta"
+                  - option "AOK - Angolan Kwanza"
+                  - option "ARS - Argentina Peso"
+                  - option "ARA - Argentinian Austral"
+                  - option "AMD - Armenian Dram"
+                  - option "AWG - Aruban Guilder"
+                  - option "AUD - Australian Dollar"
+                  - option "AZM - Azerbaijan Manat"
+                  - option "BSD - Bahaman Dollar"
+                  - option "BHD - Bahrain Dinar"
+                  - option "BDT - Bangladesh Taka"
+                  - option "BBD - Barbados Dollar"
+                  - option "BZD - Belize Dollar"
+                  - option "BYR - Belorussian Ruble"
+                  - option "XOF - Benin C.f.A. Franc"
+                  - option "BMD - Bermudan Dollar"
+                  - option "BOB - Bolivian Boliviano"
+                  - option "BAD - Bosnia-Herzogovinian Dinar"
+                  - option "BWP - Botswana Pula"
+                  - option "BRR - Brazil"
+                  - option "BRL - Brazilian Real"
+                  - option "GBP - British Pound"
+                  - option "BND - Brunei Dollar"
+                  - option "BGN - Bulgarian Lev"
+                  - option "BIF - Burundi Franc"
+                  - option "KHR - Cambodian Riel"
+                  - option "CAD - Canadian Dollar"
+                  - option "CVE - Cape Verde Escudo"
+                  - option "KYD - Cayman Dollar"
+                  - option "CLP - Chilean Peso"
+                  - option "CNY - China"
+                  - option "COP - Colombian Peso"
+                  - option "KMF - Comoros Franc"
+                  - option "CRC - Costa Rica Colon"
+                  - option "HRD - Croatian Dinar"
+                  - option "CUP - Cuban Peso"
+                  - option "CYP - Cyprus Pound"
+                  - option "CZK - Czech Krona"
+                  - option "DKK - Danish Krone"
+                  - option "DJF - Djibouti Franc"
+                  - option "DOP - Dominican Peso"
+                  - option "DRP - Dominican Republic Peso"
+                  - option "XCD - East Carribean Dollar"
+                  - option "ECS - Ecuador Sucre"
+                  - option "EGP - Egyptian Pound"
+                  - option "SVC - El Salvador Colon"
+                  - option "EEK - Estonian Krone"
+                  - option "ETB - Ethiopian Birr"
+                  - option "EUR - Euro"
+                  - option "FKP - Falkland Pound"
+                  - option "FJD - Fiji Dollar"
+                  - option "XAF - Gabon C.f.A Franc"
+                  - option "GMD - Gambian Dalasi"
+                  - option "GEK - Georgian Kupon"
+                  - option "GHC - Ghanian Cedi"
+                  - option "GIP - Gibraltar Pound"
+                  - option "GTQ - Guatemalan Quedzal"
+                  - option "GNF - Guinea Franc"
+                  - option "GWP - Guinea Peso"
+                  - option "GYD - Guyanese Dollar"
+                  - option "HTG - Haitian Gourde"
+                  - option "HNL - Honduran Lempira"
+                  - option "HKD - Hong Kong Dollar"
+                  - option "HUF - Hungarian forint"
+                  - option "ISK - Iceland Krona"
+                  - option "IDR - Indonesian Rupiah"
+                  - option "INR - Indian Rupee"
+                  - option "IRR - Iranian Rial"
+                  - option "IQD - Iraqui Dinar"
+                  - option "ILS - Israeli Scheckel"
+                  - option "JMD - Jamaican Dollar"
+                  - option "JPY - Japanese Yen"
+                  - option "JOD - Jordanian Dinar"
+                  - option "KZT - Kazakhstani Tenge"
+                  - option "KES - Kenyan Shilling"
+                  - option "KIS - Kirghizstan Som"
+                  - option "KWD - Kuwaiti Dinar"
+                  - option "LAK - Laotian Kip"
+                  - option "LVL - Latvian Lat"
+                  - option "LBP - Lebanese Pound"
+                  - option "SLL - Leone"
+                  - option "LSL - Lesotho Loti"
+                  - option "LRD - Liberian Dollar"
+                  - option "LYD - Libyan Dinar"
+                  - option "LTL - Lithuanian Lita"
+                  - option "MOP - Macao Pataca"
+                  - option "MGF - Madagascan Franc"
+                  - option "MWK - Malawi Kwacha"
+                  - option "MYR - Malaysian Ringgit"
+                  - option "MVR - Maldive Rufiyaa"
+                  - option "MTL - Maltese Lira"
+                  - option "MRO - Mauritanian Ouguiya"
+                  - option "MUR - Mauritius Rupee"
+                  - option "MXN - Mexican Peso (new)"
+                  - option "MXP - Mexican Peso (old)"
+                  - option "MDL - Moldavian Lei"
+                  - option "MNT - Mongolian Tugrik"
+                  - option "MAD - Moroccan Dirham"
+                  - option "MZM - Mozambique Metical"
+                  - option "NPR - Nepalese Rupee"
+                  - option "NIS - New Israeli Shekel"
+                  - option "TWD - New Taiwan Dollar"
+                  - option "NZD - New Zealand Dollar"
+                  - option "NIC - Nicaragua"
+                  - option "NIO - Nicaraguan Cordoba"
+                  - option "NGN - Nigerian Naira"
+                  - option "KPW - North Korean Won"
+                  - option "NOK - Norwegian Krone"
+                  - option "OMR - Omani Rial"
+                  - option "PKR - Pakistan Rupee"
+                  - option "PAB - Panamanian Balboa"
+                  - option "PGK - Papua New Guinea Kina"
+                  - option "PYG - Paraguayan Guarani"
+                  - option "SOL - Peru"
+                  - option "PEI - Peruvian Inti"
+                  - option "PES - Peruvian Sol"
+                  - option "PEN - Peruvian Sol - New"
+                  - option "PHP - Philippino Peso"
+                  - option "PLZ - Poland"
+                  - option "PLN - Polish Zloty"
+                  - option "QAR - Qatar Riyal"
+                  - option "ROL - Romanian Leu"
+                  - option "RUR - Russian Rouble"
+                  - option "SUR - Russian Ruble (old)"
+                  - option "RWF - Rwanda Franc"
+                  - option "WST - Samoan Tala"
+                  - option "CDP - Santo Domiongo"
+                  - option "STD - Sao Tome / Principe Dobra"
+                  - option "SAR - Saudi Riyal"
+                  - option "SCR - Seychelles Rupee"
+                  - option "SGD - Singapore Dollar"
+                  - option "SBD - Solomon Islands Dollar"
+                  - option "SOS - Somalian Shilling"
+                  - option "ZAR - South African Rand"
+                  - option "KRW - South Korean Won"
+                  - option "LKR - Sri Lankan Rupee"
+                  - option "SHP - St.Helena Pound"
+                  - option "SDP - Sudanese Pound"
+                  - option "SRG - Surinam Guilder"
+                  - option "SZL - Swaziland Lilangeni"
+                  - option "SEK - Swedish Krona"
+                  - option "CHF - Swiss Franc"
+                  - option "SYP - Syrian Pound"
+                  - option "TJR - Tadzhikistani Ruble"
+                  - option "TZS - Tanzanian Shilling"
+                  - option "THB - Thailand Baht"
+                  - option "TPE - Timor Escudo"
+                  - option "TOP - Tongan Pa'anga"
+                  - option "TTD - Trinidad and Tobago Dollar"
+                  - option "TND - Tunisian Dinar"
+                  - option "TRY - Turkish Lira"
+                  - option "TMM - Turkmenistani Manat"
+                  - option "UGS - Ugandan Shilling"
+                  - option "UAH - Ukrainian Hryvnia"
+                  - option "AED - United Arab Emirates Dirham"
+                  - option "USD - American Dollar" [selected]
+                  - option "UYU - Uruguay"
+                  - option "UYP - Uruguayan New Peso"
+                  - option "VUV - Vanuatu Vatu"
+                  - option "VEB - Venezuelan Bolivar"
+                  - option "VND - Vietnamese Dong"
+                  - option "ANG - West Indian Guilder"
+                  - option "YER - Yemeni Ryal"
+                  - option "ZRZ - Zaire"
+                  - option "ZMK - Zambian Kwacha"
+                  - option "ZWD - Zimbabwean Dollar"
+            - row "Industry Number Of Employees" [ref=e527]:
+              - cell "Industry" [ref=e528]
+              - cell [ref=e529]:
+                - combobox [ref=e530]:
+                  - option [selected]
+                  - option "Aerospace"
+                  - option "Computer Hardware"
+                  - option "Computer Software"
+                  - option "Distribution"
+                  - option "Finance"
+                  - option "General Services"
+                  - option "Health Care"
+                  - option "Insurance"
+                  - option "Manufacturing"
+                  - option "Media"
+                  - option "Non-profit"
+                  - option "Real Estate"
+                  - option "Retail"
+                  - option "E-tailer"
+                  - option "Telecommunications"
+                  - option "Press"
+              - cell "Number Of Employees" [ref=e531]
+              - cell [ref=e532]:
+                - textbox [ref=e533]
+            - row "Ownership" [ref=e534]:
+              - cell "Ownership" [ref=e535]
+              - cell [ref=e536]:
+                - combobox [ref=e537]:
+                  - option [selected]
+                  - option "Sole Proprietorship"
+                  - option "Partnership"
+                  - option "LLC/LLP"
+                  - option "S-Corporation"
+                  - option "Corporation"
+                  - option "Public Corporation"
+            - row "SIC Code Ticker Symbol" [ref=e538]:
+              - cell "SIC Code" [ref=e539]
+              - cell [ref=e540]:
+                - textbox [ref=e541]
+              - cell "Ticker Symbol" [ref=e542]
+              - cell [ref=e543]:
+                - textbox [ref=e544]
+            - row "Description" [ref=e545]:
+              - cell "Description" [ref=e546]
+              - cell [ref=e547]:
+                - textbox [ref=e548]
+            - row "Important Note" [ref=e549]:
+              - cell "Important Note" [ref=e550]
+              - cell [ref=e551]:
+                - textbox [ref=e552]
+            - row "Contact Information" [ref=e553]:
+              - cell [ref=e554]
+              - cell "Contact Information" [ref=e555]
+            - row "Country Code 1" [ref=e556]:
+              - cell "Country Code" [ref=e557]
+              - cell "1" [ref=e558]:
+                - textbox [ref=e559]: "1"
+            - row "Area Code Phone Number" [ref=e560]:
+              - cell "Area Code" [ref=e561]
+              - cell [ref=e562]:
+                - textbox [ref=e563]
+              - cell "Phone Number" [ref=e564]
+              - cell [ref=e565]:
+                - textbox [ref=e566]
+            - row "Extension Person to Ask For" [ref=e567]:
+              - cell "Extension" [ref=e568]
+              - cell [ref=e569]:
+                - textbox [ref=e570]
+              - cell "Person to Ask For" [ref=e571]
+              - cell [ref=e572]:
+                - textbox [ref=e573]
+            - row "E-Mail Address Web Url" [ref=e574]:
+              - cell "E-Mail Address" [ref=e575]
+              - cell [ref=e576]:
+                - textbox [ref=e577]
+              - cell "Web Url" [ref=e578]
+              - cell [ref=e579]:
+                - textbox [ref=e580]
+            - row "Primary Address" [ref=e581]:
+              - cell [ref=e582]
+              - cell "Primary Address" [ref=e583]
+            - row "To Name Attention Name" [ref=e584]:
+              - cell "To Name" [ref=e585]
+              - cell [ref=e586]:
+                - textbox [ref=e587]
+              - cell "Attention Name" [ref=e588]
+              - cell [ref=e589]:
+                - textbox [ref=e590]
+            - row "Address Line 1 Address Line 2" [ref=e591]:
+              - cell "Address Line 1" [ref=e592]
+              - cell [ref=e593]:
+                - textbox [ref=e594]
+              - cell "Address Line 2" [ref=e595]
+              - cell [ref=e596]:
+                - textbox [ref=e597]
+            - row "City State/Province" [ref=e598]:
+              - cell "City" [ref=e599]
+              - cell [ref=e600]:
+                - textbox [ref=e601]
+              - cell "State/Province" [ref=e602]
+              - cell [ref=e603]:
+                - combobox [ref=e604]:
+                  - option [selected]
+                  - option "84057"
+                  - option "Alabama"
+                  - option "Alaska"
+                  - option "Arizona"
+                  - option "Arkansas"
+                  - option "Armed Forces Americas"
+                  - option "Armed Forces Europe"
+                  - option "Armed Forces Pacific"
+                  - option "California"
+                  - option "Colorado"
+                  - option "Connecticut"
+                  - option "Delaware"
+                  - option "District of Columbia"
+                  - option "Florida"
+                  - option "Georgia"
+                  - option "Guam"
+                  - option "Hawaii"
+                  - option "Idaho"
+                  - option "Illinois"
+                  - option "Indiana"
+                  - option "Iowa"
+                  - option "Kansas"
+                  - option "Kentucky"
+                  - option "Louisiana"
+                  - option "Maine"
+                  - option "Maryland"
+                  - option "Massachusetts"
+                  - option "Michigan"
+                  - option "Minnesota"
+                  - option "Mississippi"
+                  - option "Missouri"
+                  - option "Montana"
+                  - option "Nebraska"
+                  - option "Nevada"
+                  - option "New Hampshire"
+                  - option "New Jersey"
+                  - option "New Mexico"
+                  - option "New York"
+                  - option "North Carolina"
+                  - option "North Dakota"
+                  - option "Ohio"
+                  - option "Oklahoma"
+                  - option "Oregon"
+                  - option "Pennsylvania"
+                  - option "Puerto Rico"
+                  - option "Rhode Island"
+                  - option "South Carolina"
+                  - option "South Dakota"
+                  - option "Tennessee"
+                  - option "Texas"
+                  - option "Utah"
+                  - option "Vermont"
+                  - option "Virgin Islands"
+                  - option "Virginia"
+                  - option "Washington"
+                  - option "West Virginia"
+                  - option "Wisconsin"
+                  - option "Wyoming"
+            - row "Zip/Postal Code Country United States" [ref=e605]:
+              - cell "Zip/Postal Code" [ref=e606]
+              - cell [ref=e607]:
+                - textbox [ref=e608]
+              - cell "Country" [ref=e609]
+              - cell "United States" [ref=e610]:
+                - combobox [ref=e611]:
+                  - option
+                  - option "Afghanistan"
+                  - option "Albania"
+                  - option "Algeria"
+                  - option "American Samoa"
+                  - option "Andorra"
+                  - option "Angola"
+                  - option "Anguilla"
+                  - option "Antarctica"
+                  - option "Antigua And Barbuda"
+                  - option "Argentina"
+                  - option "Armenia"
+                  - option "Aruba"
+                  - option "Australia"
+                  - option "Austria"
+                  - option "Azerbaijan"
+                  - option "Bahamas"
+                  - option "Bahrain"
+                  - option "Bangladesh"
+                  - option "Barbados"
+                  - option "Belarus"
+                  - option "Belgium"
+                  - option "Belize"
+                  - option "Benin"
+                  - option "Bermuda"
+                  - option "Bhutan"
+                  - option "Bolivia"
+                  - option "Bosnia And Herzegowina"
+                  - option "Botswana"
+                  - option "Bouvet Island"
+                  - option "Brazil"
+                  - option "British Indian Ocean Territory"
+                  - option "Brunei Darussalam"
+                  - option "Bulgaria"
+                  - option "Burkina Faso"
+                  - option "Burundi"
+                  - option "Cambodia"
+                  - option "Cameroon"
+                  - option "Canada"
+                  - option "Cape Verde"
+                  - option "Cayman Islands"
+                  - option "Central African Republic"
+                  - option "Chad"
+                  - option "Chile"
+                  - option "China"
+                  - option "Christmas Island"
+                  - option "Cocos (keeling) Islands"
+                  - option "Colombia"
+                  - option "Comoros"
+                  - option "Congo"
+                  - option "Congo, The Democratic Republic Of The"
+                  - option "Cook Islands"
+                  - option "Costa Rica"
+                  - option "Cote D'ivoire"
+                  - 'option "Croatia (local Name: Hrvatska)"'
+                  - option "Cuba"
+                  - option "Cyprus"
+                  - option "Czech Republic"
+                  - option "Denmark"
+                  - option "Djibouti"
+                  - option "Dominica"
+                  - option "Dominican Republic"
+                  - option "East Timor"
+                  - option "Ecuador"
+                  - option "Egypt"
+                  - option "El Salvador"
+                  - option "England"
+                  - option "Equatorial Guinea"
+                  - option "Eritrea"
+                  - option "Estonia"
+                  - option "Ethiopia"
+                  - option "Falkland Islands (malvinas)"
+                  - option "Faroe Islands"
+                  - option "Fiji"
+                  - option "Finland"
+                  - option "France"
+                  - option "France, Metropolitan"
+                  - option "French Guiana"
+                  - option "French Polynesia"
+                  - option "French Southern Territories"
+                  - option "Gabon"
+                  - option "Gambia"
+                  - option "Georgia"
+                  - option "Germany"
+                  - option "Ghana"
+                  - option "Gibraltar"
+                  - option "Greece"
+                  - option "Greenland"
+                  - option "Grenada"
+                  - option "Guadeloupe"
+                  - option "Guam"
+                  - option "Guatemala"
+                  - option "Guinea"
+                  - option "Guinea-bissau"
+                  - option "Guyana"
+                  - option "Haiti"
+                  - option "Heard And Mc Donald Islands"
+                  - option "Holy See (vatican City State)"
+                  - option "Honduras"
+                  - option "Hong Kong"
+                  - option "Hungary"
+                  - option "Iceland"
+                  - option "India"
+                  - option "Indonesia"
+                  - option "Iran (islamic Republic Of)"
+                  - option "Iraq"
+                  - option "Ireland"
+                  - option "Israel"
+                  - option "Italy"
+                  - option "Jamaica"
+                  - option "Japan"
+                  - option "Jordan"
+                  - option "Kazakhstan"
+                  - option "Kenya"
+                  - option "Kiribati"
+                  - option "Korea, Democratic People's Republic Of"
+                  - option "Korea, Republic Of"
+                  - option "Kuwait"
+                  - option "Kyrgyzstan"
+                  - option "Lao People's Democratic Republic"
+                  - option "Latvia"
+                  - option "Lebanon"
+                  - option "Lesotho"
+                  - option "Liberia"
+                  - option "Libyan Arab Jamahiriya"
+                  - option "Liechtenstein"
+                  - option "Lithuania"
+                  - option "Luxembourg"
+                  - option "Macau"
+                  - option "Macedonia, The Former Yugoslav Republic Of"
+                  - option "Madagascar"
+                  - option "Malawi"
+                  - option "Malaysia"
+                  - option "Maldives"
+                  - option "Mali"
+                  - option "Malta"
+                  - option "Marshall Islands"
+                  - option "Martinique"
+                  - option "Mauritania"
+                  - option "Mauritius"
+                  - option "Mayotte"
+                  - option "Mexico"
+                  - option "Micronesia, Federated States Of"
+                  - option "Moldova, Republic Of"
+                  - option "Monaco"
+                  - option "Mongolia"
+                  - option "Montenegro"
+                  - option "Montserrat"
+                  - option "Morocco"
+                  - option "Mozambique"
+                  - option "Myanmar"
+                  - option "N.Ireland"
+                  - option "Namibia"
+                  - option "Nauru"
+                  - option "Nepal"
+                  - option "Netherlands"
+                  - option "Netherlands Antilles"
+                  - option "New Caledonia"
+                  - option "New Zealand"
+                  - option "Nicaragua"
+                  - option "Niger"
+                  - option "Nigeria"
+                  - option "Niue"
+                  - option "Norfolk Island"
+                  - option "Northern Mariana Islands"
+                  - option "Norway"
+                  - option "Oman"
+                  - option "Pakistan"
+                  - option "Palau"
+                  - option "Palestinian Territory, Occupied"
+                  - option "Panama"
+                  - option "Papua New Guinea"
+                  - option "Paraguay"
+                  - option "Peru"
+                  - option "Philippines"
+                  - option "Pitcairn"
+                  - option "Poland"
+                  - option "Portugal"
+                  - option "Puerto Rico"
+                  - option "Qatar"
+                  - option "Reunion"
+                  - option "Romania"
+                  - option "Russian Federation"
+                  - option "Rwanda"
+                  - option "Saint Kitts And Nevis"
+                  - option "Saint Lucia"
+                  - option "Saint Vincent And The Grenadines"
+                  - option "Samoa"
+                  - option "San Marino"
+                  - option "Sao Tome And Principe"
+                  - option "Saudi Arabia"
+                  - option "Scotland"
+                  - option "Senegal"
+                  - option "Serbia"
+                  - option "Seychelles"
+                  - option "Sierra Leone"
+                  - option "Singapore"
+                  - option "Slovakia (slovak Republic)"
+                  - option "Slovenia"
+                  - option "Solomon Islands"
+                  - option "Somalia"
+                  - option "South Africa"
+                  - option "South Georgia And The South Sandwich Islands"
+                  - option "Spain"
+                  - option "Sri Lanka"
+                  - option "St. Helena"
+                  - option "St. Pierre And Miquelon"
+                  - option "Sudan"
+                  - option "Suriname"
+                  - option "Svalbard And Jan Mayen Islands"
+                  - option "Swaziland"
+                  - option "Sweden"
+                  - option "Switzerland"
+                  - option "Syrian Arab Republic"
+                  - option "Taiwan, Province Of China"
+                  - option "Tajikistan"
+                  - option "Tanzania, United Republic Of"
+                  - option "Thailand"
+                  - option "Togo"
+                  - option "Tokelau"
+                  - option "Tonga"
+                  - option "Trinidad And Tobago"
+                  - option "Tunisia"
+                  - option "Turkey"
+                  - option "Turkmenistan"
+                  - option "Turks And Caicos Islands"
+                  - option "Tuvalu"
+                  - option "Uganda"
+                  - option "Ukraine"
+                  - option "United Arab Emirates"
+                  - option "United Kingdom"
+                  - option "United States" [selected]
+                  - option "United States Minor Outlying Islands"
+                  - option "Uruguay"
+                  - option "Uzbekistan"
+                  - option "Vanuatu"
+                  - option "Venezuela"
+                  - option "Viet Nam"
+                  - option "Virgin Islands (british)"
+                  - option "Virgin Islands (u.s.)"
+                  - option "Wales"
+                  - option "Wallis And Futuna Islands"
+                  - option "Western Sahara"
+                  - option "Yemen"
+                  - option "Yugoslavia"
+                  - option "Zambia"
+                  - option "Zimbabwe"
+            - row "Zip/Postal Code Extension" [ref=e612]:
+              - cell "Zip/Postal Code Extension" [ref=e613]
+              - cell [ref=e614]:
+                - textbox [ref=e615]
+            - row "Create Lead" [ref=e616]:
+              - cell [ref=e617]
+              - cell "Create Lead" [ref=e618]:
+                - button "Create Lead" [ref=e619] [cursor=pointer]
+      - generic [ref=e620]:
+        - generic [ref=e621]:
+          - link "Opentaps Open Source ERP + CRM" [ref=e622] [cursor=pointer]:
+            - /url: http://www.opentaps.org
+          - text: 1.5.0. opentaps is a trademark of
+          - link "Open Source Strategies, Inc." [ref=e623] [cursor=pointer]:
+            - /url: http://www.opentaps.org
+        - generic [ref=e624]:
+          - text: This application is free software under the terms of the
+          - link "Affero General Public License v3" [ref=e625] [cursor=pointer]:
+            - /url: http://www.opentaps.org/about-opentaps/licensing
+          - text: WITH ABSOLUTELY NO WARRANTY.
+          - text: It is also available under
+          - link "commercial licenses" [ref=e626] [cursor=pointer]:
+            - /url: http://www.opentaps.org/services-support/professional-edition
+          - text: from Open Source Strategies, Inc.
+        - generic [ref=e627]:
+          - text: (c)
+          - link "Open Source Strategies, Inc." [ref=e628] [cursor=pointer]:
+            - /url: http://www.opentaps.org
+        - generic [ref=e629]:
+          - text: To learn more about opentaps, follow us on
+          - link "Facebook" [ref=e630] [cursor=pointer]:
+            - /url: http://www.facebook.com/pages/opentaps/285070770315
+            - img "Facebook" [ref=e631]
+          - text: And
+          - link "twitter" [ref=e632] [cursor=pointer]:
+            - /url: http://twitter.com/opentaps
+            - img "twitter" [ref=e633]
+  - iframe
+  - iframe
+```

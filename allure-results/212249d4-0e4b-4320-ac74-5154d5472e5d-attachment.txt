@@ -1,0 +1,16 @@
+Navigated to Leaftaps login page
+Entered username: demosalesmanager
+Entered password: crmsfa
+Clicked login button
+Login successful - page loaded
+✓ Successfully logged in for bulk lead creation
+
+--- Creating Lead 1 ---
+Company: Torp and Sons
+Name: Abe Romaguera
+Navigated to CRM/SFA module
+Navigated to Leads section
+Clicked Create Lead button
+Entered company name: Torp and Sons
+Entered first name: Abe
+Entered last name: Romaguera

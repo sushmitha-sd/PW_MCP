@@ -1,0 +1,23 @@
+{
+  "name": "mcp_ai",
+  "version": "1.0.0",
+  "description": "Playwright Automation for Leaftaps Application",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "faker": "^5.5.3",
+    "@faker-js/faker": "^8.0.0",
+    "allure-playwright": "^2.9.2"
+  }
+}

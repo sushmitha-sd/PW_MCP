@@ -1,0 +1,55 @@
+[@faker-js/faker]: faker.phone.number(format) is deprecated since v8.1 and will be removed in v9.0. Please use faker.phone.number(), faker.string.numeric() or faker.helpers.fromRegExp() instead.
+✗ Test Failed with error: page.fill: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('#createLeadForm_title')
+
+    at LeadPage.fillText (C:\Automation\MCP_AI\pages\basePage.ts:49:21)
+    at LeadPage.fillLeadForm (C:\Automation\MCP_AI\pages\leadPage.ts:92:18)
+    at LeadPage.createLead (C:\Automation\MCP_AI\pages\leadPage.ts:143:5)
+    at C:\Automation\MCP_AI\tests\createLead.spec.ts:73:5 {
+  Symbol(step): {
+    location: {
+      file: 'C:\\Automation\\MCP_AI\\pages\\basePage.ts',
+      line: 49,
+      column: 21,
+      function: 'LeadPage.fillText'
+    },
+    category: 'pw:api',
+    title: `Fill "Principal Web Officer" locator('#createLeadForm_title')`,
+    apiName: 'page.fill',
+    params: {
+      selector: '#createLeadForm_title',
+      value: 'Principal Web Officer',
+      timeout: 0
+    },
+    group: undefined,
+    stepId: 'pw:api@53',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@53',
+      _title: `Fill "Principal Web Officer" locator('#createLeadForm_title')`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1774156945496,
+    error: {
+      message: 'Error: page.fill: Test timeout of 30000ms exceeded.\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('#createLeadForm_title')\x1B[22m\n",
+      stack: 'Error: page.fill: Test timeout of 30000ms exceeded.\n' +
+        'Call log:\n' +
+        "\x1B[2m  - waiting for locator('#createLeadForm_title')\x1B[22m\n" +
+        '\n' +
+        '    at LeadPage.fillText (C:\\Automation\\MCP_AI\\pages\\basePage.ts:49:21)\n' +
+        '    at LeadPage.fillLeadForm (C:\\Automation\\MCP_AI\\pages\\leadPage.ts:92:18)\n' +
+        '    at LeadPage.createLead (C:\\Automation\\MCP_AI\\pages\\leadPage.ts:143:5)\n' +
+        '    at C:\\Automation\\MCP_AI\\tests\\createLead.spec.ts:73:5',
+      cause: undefined
+    }
+  }
+}
